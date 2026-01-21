@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Noto Sans", sans-serif;
+}
+
+/* NAV */
+.site-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+}
+
+.site-nav img {
+    height: 80px;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 20px;
+}
+
+.hero-text h1 {
+    font-family: "Ubuntu", sans-serif;
+    color: #5e5e5e;
+}
+
+/* SECTIONS */
+.section {
+    padding: 90px 20px; /* increased height cleanly */
+    text-align: center;
+}
+
+.section-dark {
+    background: #000;
+    color: #fff;
+}
+
+.section-heading h1 {
+    font-family: "Ubuntu", sans-serif;
+    color: #5e5e5e;
+}
+
+.section-dark .section-heading h1,
+.section-dark h3 {
+    color: #fff;
+}
+
+hr {
+    width: 80px;
+    height: 3px;
+    background: #999;
+    border: none;
+    margin: 24px auto;
+}
+
+/* GRIDS */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+}
+
+/* EXPERTISE */
+.expertise-card {
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.expertise-card img {
+    height: 180px;
+    object-fit: contain;
+}
+
+/* SERVICES */
+.service-card {
+    border: 1px solid #555;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.service-card img {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* WHY */
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.why-card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+/* AMAZING FACTS */
+.facts-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 50px;
+}
+
+.fact-card {
+    background: #d6cccc;
+    width: 260px;
+    height: 240px;
+    border-radius: 16px;
+    transform: rotate(-30deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.fact-card h1 {
+    font-weight: 700;
+}
+
+
+
+
+/* OUR CLIENTS */
+.client-card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+
+/* ABOUT */
+.about-text {
+    max-width: 900px;
+    margin: auto;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* FAQ */
+.faq-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* FOOTER */
+.site-footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 24px;
+    font-size: 0.9rem;
+}
